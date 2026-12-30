@@ -1,0 +1,6 @@
+SELECT COUNT(*) FROM orders;
+SELECT DATABASE();
+
+SHOW TABLES;
+
+SELECT COUNT(*) FROM olist_ecommerce.orders;
