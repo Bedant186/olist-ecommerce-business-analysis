@@ -3,6 +3,20 @@
 ## Project Overview
 An end-to-end data analytics project using the Brazilian Olist E-Commerce dataset to analyze sales performance, customer behaviour, product categories, payment methods, delivery performance and customer reviews.
 
+## Dashboard Preview
+
+### 1. Executive Overview
+![Executive Overview](dashboards/executive_overview.png)
+
+### 2. Sales Analysis
+![Sales Analysis](dashboards/sales_analysis.png)
+
+### 3. Customer Analysis
+![Customer Analysis](dashboards/customer_analysis.png)
+
+### 4. Delivery & Customer Satisfaction
+![Delivery Analysis](dashboards/delivery_analysis.png)
+
 ## Tools & Technologies
 - **SQL (MySQL):** Business analysis, aggregations, joins, CTEs, window functions and customer segmentation.
 - **Python:** Pandas, NumPy and Matplotlib for data cleaning and exploratory analysis.
